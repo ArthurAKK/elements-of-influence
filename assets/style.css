@@ -1,0 +1,146 @@
+/* ============================================================
+   Elements of Influence — shared course stylesheet
+   Tufte-inspired: warm paper, serif body, generous margins,
+   prints cleanly, bilingual (中文 + English) friendly.
+   Linked by every lesson and reference document.
+   ============================================================ */
+
+:root {
+  --paper:      #fdfcf8;
+  --ink:        #1a1a18;
+  --ink-soft:   #45433d;
+  --rule:       #e3ded2;
+  --accent:     #8a2b2b;   /* deep red — headings, key terms */
+  --accent-2:   #2f5d50;   /* deep teal — secondary, English glosses */
+  --highlight:  #fbf3d6;   /* soft amber — callouts */
+  --max:        42rem;
+  --serif:      "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Songti SC", "STSong", serif;
+  --sans:       "Inter", "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+html { font-size: 18px; -webkit-text-size-adjust: 100%; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  line-height: 1.6;
+  margin: 0;
+  padding: 4rem 1.5rem 6rem;
+}
+
+.wrap { max-width: var(--max); margin: 0 auto; }
+
+/* ---- Course chrome ---- */
+.eyebrow {
+  font-family: var(--sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin: 0 0 0.4rem;
+}
+.lesson-no { color: var(--accent); font-weight: 600; }
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.15;
+  margin: 0 0 0.3rem;
+  font-weight: 600;
+}
+h1 .en { display:block; font-size: 1.05rem; color: var(--ink-soft); font-style: italic; font-weight: 400; margin-top: .3rem;}
+h2 {
+  font-size: 1.3rem;
+  margin: 2.6rem 0 0.6rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid var(--rule);
+  font-weight: 600;
+}
+h3 { font-size: 1.05rem; margin: 1.8rem 0 0.4rem; color: var(--accent-2); }
+
+p { margin: 0.7rem 0; }
+.lead { font-size: 1.12rem; color: var(--ink-soft); }
+
+a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(138,43,43,0.3); }
+a:hover { border-bottom-color: var(--accent); }
+
+/* ---- Key term: bilingual ---- */
+.term { color: var(--accent); font-weight: 600; }
+.en   { font-family: var(--sans); font-size: 0.86em; color: var(--accent-2); }
+em.en, .en em { font-style: italic; }
+
+/* ---- Callout / aside ---- */
+.callout {
+  background: var(--highlight);
+  border-left: 3px solid var(--accent);
+  padding: 0.9rem 1.1rem;
+  margin: 1.4rem 0;
+  border-radius: 0 4px 4px 0;
+}
+.callout .label {
+  font-family: var(--sans); font-size: 0.7rem; letter-spacing: .12em;
+  text-transform: uppercase; color: var(--accent); display:block; margin-bottom:.3rem;
+}
+
+.aside {
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+  border-left: 2px solid var(--rule);
+  padding-left: 0.9rem;
+  margin: 1.2rem 0;
+}
+
+/* ---- The "win" banner ---- */
+.win {
+  font-family: var(--sans);
+  background: var(--accent-2);
+  color: #f4f1e8;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  margin: 1.2rem 0 2rem;
+}
+.win b { color: #fff; }
+
+/* ---- Tables / matrices ---- */
+table { border-collapse: collapse; width: 100%; margin: 1.4rem 0; font-size: 0.95rem; }
+th, td { text-align: left; padding: 0.5rem 0.7rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-family: var(--sans); font-size: 0.78rem; letter-spacing: .05em; text-transform: uppercase; color: var(--accent-2); }
+
+/* ---- Family cards (the three families of influence) ---- */
+.families { display: grid; grid-template-columns: 1fr; gap: 0.8rem; margin: 1.4rem 0; }
+@media (min-width: 640px) { .families { grid-template-columns: repeat(3, 1fr); } }
+.fam {
+  border: 1px solid var(--rule); border-top: 4px solid var(--accent);
+  border-radius: 6px; padding: 0.9rem 1rem; background: #fff;
+}
+.fam.rel { border-top-color: var(--accent-2); }
+.fam.insp { border-top-color: #b8860b; }
+.fam h4 { margin: 0 0 .2rem; font-size: 1rem; }
+.fam .sub { font-family: var(--sans); font-size: 0.72rem; color: var(--ink-soft); margin-bottom:.5rem; }
+.fam ul { margin: 0; padding-left: 1.1rem; font-size: 0.9rem; }
+.fam li { margin: 0.2rem 0; }
+
+/* ---- Footer / navigation ---- */
+.foot {
+  margin-top: 3.5rem; padding-top: 1.2rem; border-top: 1px solid var(--rule);
+  font-family: var(--sans); font-size: 0.85rem; color: var(--ink-soft);
+}
+.foot a { font-weight: 500; }
+.ask {
+  font-family: var(--sans); font-size: 0.88rem;
+  background: #fff; border: 1px dashed var(--accent); border-radius: 6px;
+  padding: 0.8rem 1rem; margin: 2rem 0 0; color: var(--ink-soft);
+}
+
+/* ---- Source recommendation ---- */
+.source { font-family: var(--sans); font-size: 0.9rem; background:#fff; border:1px solid var(--rule); border-radius:6px; padding: .8rem 1rem; margin: 1.4rem 0; }
+.source .label { color: var(--accent); font-weight:600; }
+
+/* ---- Print ---- */
+@media print {
+  body { background: #fff; padding: 0; font-size: 11pt; }
+  .ask, .quiz-reset { display: none; }
+  a { color: var(--ink); border: none; }
+  .fam, .source, .callout { break-inside: avoid; }
+}
