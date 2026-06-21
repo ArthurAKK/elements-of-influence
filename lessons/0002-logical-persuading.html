@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第 2 课 · 逻辑说服</title>
+<link rel="stylesheet" href="../assets/style.css">
+<style>
+  /* 本课专用：claim → evidence → reasoning 骨架图 */
+  .skeleton{display:flex;flex-direction:column;gap:.55rem;margin:1.2rem 0;}
+  .skeleton .bone{border:1px solid var(--rule);border-left:5px solid var(--accent);
+    border-radius:8px;background:#fff;padding:.75rem .95rem;}
+  .skeleton .bone .k{font-family:var(--sans);font-size:.72rem;letter-spacing:.08em;
+    text-transform:uppercase;color:var(--ink-soft);}
+  .skeleton .bone .v{font-size:1.02rem;}
+  .skeleton .bone.bridge{border-left-color:var(--accent-2);background:var(--highlight);}
+  .skeleton .arrow{align-self:center;color:var(--ink-soft);font-size:1.1rem;line-height:.6;}
+  .traps{list-style:none;padding:0;margin:1rem 0;}
+  .traps li{border:1px solid var(--rule);border-radius:8px;background:#fff;
+    padding:.8rem 1rem;margin:.55rem 0;}
+  .traps .h{font-weight:600;color:var(--accent);}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="eyebrow"><span class="lesson-no">LESSON 02</span> · Elements of Influence · 理性家族 RATIONAL</p>
+  <h1>逻辑说服<span class="en">Logical Persuading — the world's most-used tool, and where it backfires</span></h1>
+
+  <p class="win">本课的<b>一个赢</b>：你能把任何一个主张，搭成<b>主张 → 证据 → 推理</b>三段骨架（而不是只甩一句结论或一堆数据），并能当场认出逻辑说服<b>什么时候会反噬</b>，知道该收手换招。</p>
+
+  <p class="lead">这是<a href="../reference/glossary.html#logical-persuading">理性家族</a>的第一把工具，也是全球用得最多、整体最有效的一招。正因为太顺手，大多数人只会用它——所以把它用好、又知道它的边界，是你的第一个真本事。</p>
+
+  <h2>1 · 它是什么</h2>
+  <p><span class="term">逻辑说服（<span class="en">Logical Persuading</span>）</span>＝用<b>逻辑、证据、推理</b>来解释你的主张，让对方"想通了"而点头。它诉诸的是对方的<b>头脑</b>，不是关系，也不是情感。</p>
+  <p class="aside">为什么先学它？因为它使用频率全球第一、平均成功率也高。但请记住第 1 课的地基：理性家族多换来<a href="../reference/glossary.html#compliance-commitment">顺从</a>。逻辑能让人"认可你说得对"，却未必让人"真心想做"。这条边界，第 4 节细说。</p>
+
+  <h2>2 · 骨架：主张 → 证据 → 推理</h2>
+  <p>多数人说服失败，不是没道理，而是<b>骨架缺了一段</b>。完整的逻辑说服有三块，缺一不可：</p>
+
+  <div class="skeleton">
+    <div class="bone">
+      <div class="k">① 主张 · Claim</div>
+      <div class="v">你要对方接受的那句话。<b>越具体越好</b>。<br><span class="en">"我们应该把上线推迟两周。"</span></div>
+    </div>
+    <div class="arrow">▼</div>
+    <div class="bone">
+      <div class="k">② 证据 · Evidence</div>
+      <div class="v">支撑主张的事实、数据、案例、专家意见。<br><span class="en">"测试覆盖率只有 40%，上周三个核心模块还在报错。"</span></div>
+    </div>
+    <div class="arrow">▼</div>
+    <div class="bone bridge">
+      <div class="k">③ 推理 · Reasoning（最常被省略的桥）</div>
+      <div class="v">把证据<b>连到</b>主张的那座桥——"<b>所以</b>"。<br><span class="en">"覆盖率这么低、核心还在报错，现在上线＝把 bug 直接交给客户；推迟两周能补上测试，反而更快稳定。"</span></div>
+    </div>
+  </div>
+
+  <div class="callout">
+    <span class="label">关键洞察 · The bridge people skip</span>
+    新手只给 <b>①主张</b>（"听我的，推迟"）或 <b>①+②</b>（甩一句结论再丢一堆数据）。高手一定补上 <b>③推理</b>——明确说出"<b>证据为什么支持这个主张</b>"。没有这座桥，对方看到的只是一堆数字，得自己猜你想说什么，于是不买账。
+  </div>
+
+  <h2>3 · 三段各自的质量检查</h2>
+  <table>
+    <tr><th>段</th><th>做对的样子</th><th>常见翻车</th></tr>
+    <tr><td><b>主张</b></td><td>一句话、具体、可执行</td><td>含糊（"我们得重视质量"）</td></tr>
+    <tr><td><b>证据</b></td><td>真实、相关、对方信服的来源</td><td>道听途说、与主张无关</td></tr>
+    <tr><td><b>推理</b></td><td>清楚说出"所以…"的因果</td><td>直接跳到结论，留对方自己猜</td></tr>
+  </table>
+  <p class="aside">想让证据更有分量？给它一个<b>可信来源</b>。这正是 Cialdini 的<a href="../reference/glossary.html#authority">权威原则（Authority）</a>——同样一个数据，出自权威之口，说服力更强。后面 Cialdini 专题会展开，这里先埋个扣。</p>
+
+  <h2>4 · 它什么时候反噬（最重要）</h2>
+  <p>逻辑说服强，但有三个典型陷阱，踩中越用越糟：</p>
+  <ul class="traps">
+    <li><span class="h">陷阱一 · 用错了结果</span><br>你想要的是<a href="../reference/glossary.html#compliance-commitment">承诺</a>（真心投入），却只在讲道理——逻辑顶多换来顺从。要承诺，得换<b>感召/关系家族</b>（诉诸价值、请他参与、动用关系）。</li>
+    <li><span class="h">陷阱二 · 赢了辩论，输了人</span><br>证据轰炸、步步紧逼把对方"驳倒"。对方面子挂不住，嘴上认输、心里抵触。<b>说服不是辩论赛</b>，目的是他点头，不是你赢。</li>
+    <li><span class="h">陷阱三 · 无视对方的立场与情绪</span><br>对方已有强烈成见或正在气头上时，再多逻辑也进不去——情绪是闸门。先处理情绪/建立共识，再上逻辑。</li>
+  </ul>
+  <div class="callout">
+    <span class="label">本能 · 接上第 1 课的主技能</span>
+    讲完整套骨架，对方还是没动？<b>别加大音量把同一套再讲一遍</b>——那是新手反应。这是信号：<b>换一个家族的工具</b>。读反应 → 换招，才是影响力主技能。
+  </div>
+
+  <h2>5 · 检验一下（即时反馈）</h2>
+  <p>点选项，立刻看到对错与解释。这是<b>提取练习</b>，比重读更能记住。</p>
+
+  <div class="quiz" data-quiz='[
+    {
+      "q": "逻辑说服完整的三段骨架是？",
+      "options": ["主张 → 证据 → 推理", "证据 → 情绪 → 主张", "关系 → 主张 → 证据", "主张 → 重复 → 加大音量"],
+      "answer": 0,
+      "why": "完整骨架＝<b>主张（claim）→ 证据（evidence）→ 推理（reasoning）</b>。缺了哪一段，说服力都会塌。"
+    },
+    {
+      "q": "三段里，最常被人省略、却最关键的是哪一段？",
+      "options": ["主张：大家都懒得表态", "证据：找数据太麻烦", "推理：把证据连到主张的那座「所以」桥", "结论：其实可以不要结论"],
+      "answer": 2,
+      "why": "新手往往只给主张或「主张+一堆数据」，漏掉<b>推理</b>。没有「所以…」这座桥，对方得自己猜你想说什么，于是不买账。"
+    },
+    {
+      "q": "下面哪种情形，逻辑说服最可能<b>反噬或失效</b>？",
+      "options": ["对方是陌生人，第一次打交道", "你要的是对方发自内心的承诺，而非「认可道理」", "你手上的数据特别多特别硬", "这件事有明确的公司规定可循"],
+      "answer": 1,
+      "why": "逻辑多换来<b>顺从</b>。当你要的是<b>承诺</b>（真心投入）时，再硬的逻辑也常常不够，需要换感召/关系家族的工具。"
+    },
+    {
+      "q": "你已经把骨架讲全了，对方还是不动。最<b>不该</b>做的是？",
+      "options": ["观察他的反应，换一个家族的工具", "先了解他真正在意/担心什么", "把同一套逻辑加大音量再讲一遍", "判断他要的到底是顺从还是承诺"],
+      "answer": 2,
+      "why": "「加大音量重讲一遍」是典型新手反应。对方没动是信号——该<b>读反应、换招</b>，而不是把同一招用得更用力。"
+    }
+  ]'></div>
+
+  <div class="source">
+    <span class="label">📖 首选精读来源（高质量、免费）</span>
+    <p>Terry Bacon 本人访谈 ——
+    <a href="https://www.chicagobooth.edu/careercast/influence-the-art-of-getting-others-to-follow-your-lead-with-terry-bacon-terry-bacon" target="_blank">Chicago Booth CareerCast: “Influence — The Art of Getting Others to Follow Your Lead”</a>，
+    其中他特别讲到「先谈共识、再谈分歧」，正是绕开本课陷阱三（情绪/立场闸门）的做法。</p>
+  </div>
+
+  <div class="ask">
+    🧑‍🏫 <b>把它用到你身上。</b> 给我一个你最近想说服别人的真实场景，我们一起把它搭成<b>主张 → 证据 → 推理</b>三段，并判断逻辑说服是否对路、还是该换招。
+  </div>
+
+  <div class="foot">
+    <b>下一课预告：</b>理性家族另外两把——<a href="../reference/glossary.html#legitimizing">借势/合法化</a>（"名正言顺"地提要求）与<a href="../reference/glossary.html#exchanging">交换</a>（用得最少、却常是破僵局的唯一钥匙）。<br><br>
+    参考：<a href="../reference/glossary.html">影响力术语表（完整工具箱）</a> · <a href="0001-the-influence-toolbox.html">回到第 1 课</a>
+  </div>
+
+</div>
+<script src="../assets/quiz.js"></script>
+</body>
+</html>
